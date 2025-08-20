@@ -2,6 +2,7 @@ import { createSSRApp } from "vue"
 import App from "./App.vue"
 import createRouter from "./router"
 import { createVuetify } from "vuetify"
+import 'vuetify/styles'
 
 const vuetify = createVuetify({ ssr: true })
 export const createApp = () => {
